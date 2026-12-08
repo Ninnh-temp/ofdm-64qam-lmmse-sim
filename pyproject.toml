@@ -1,0 +1,15 @@
+[project]
+name = "ofdm-64qam-lmmse-sim"
+version = "1.0.0"
+description = "Mo phong he thong SISO 64-QAM CP-OFDM tren kenh Rayleigh da duong voi phan tich tuong tac khoi va bien doi dang song"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.13",
+    "matplotlib>=3.9",
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
